@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Question Bank</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- KaTeX for rendering optional LaTeX hints/notes -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div id="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>Math Question Bank</h1>
+        <p class="subtitle">Past Paper Exercise Archive &amp; Worksheet Builder</p>
+      </div>
+      <button id="open-worksheet-btn" class="btn-primary">
+        Worksheet (<span id="worksheet-count">0</span>)
+      </button>
+    </header>
+
+    <section class="filters-panel">
+      <div class="filter-group">
+        <label for="filter-board">Exam Board / Curriculum</label>
+        <select id="filter-board">
+          <option value="">All Curricula</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filter-paper">Paper</label>
+        <select id="filter-paper" disabled>
+          <option value="">All Papers</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filter-topic">Topic</label>
+        <select id="filter-topic">
+          <option value="">All Topics</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filter-year">Year</label>
+        <select id="filter-year">
+          <option value="">All Years</option>
+        </select>
+      </div>
+
+      <div class="filter-group search-group">
+        <label for="filter-search">Search Notes / ID</label>
+        <input type="text" id="filter-search" placeholder="e.g. partial fractions, Q8..." />
+      </div>
+
+      <button id="reset-filters-btn" class="btn-secondary">Reset</button>
+    </section>
+
+    <div class="results-bar">
+      <span id="results-count">Loading questions...</span>
+    </div>
+
+    <main id="question-list" class="question-list"></main>
+  </div>
+
+  <!-- Worksheet Builder Modal -->
+  <div id="worksheet-modal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Worksheet Builder</h2>
+        <button id="close-worksheet-btn" class="btn-secondary">Close</button>
+      </div>
+      <div class="worksheet-controls">
+        <input type="text" id="worksheet-title" value="Practice Problem Set" placeholder="Worksheet Title" />
+        <label class="checkbox-label">
+          <input type="checkbox" id="include-ms-checkbox" checked />
+          Append Mark Schemes on separate page
+        </label>
+      </div>
+      <ul id="worksheet-items" class="worksheet-items"></ul>
+      <div class="modal-footer">
+        <button id="clear-worksheet-btn" class="btn-secondary">Clear All</button>
+        <button id="print-worksheet-btn" class="btn-primary">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden container populated only when printing -->
+  <div id="print-area"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

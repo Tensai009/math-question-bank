@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cie-9709-2023-mj-p32-q08",
+    "board": "cie-alevel-math",
+    "paper": "P3",
+    "year": 2023,
+    "session": "May/June",
+    "variant": "32",
+    "question_num": "Q8",
+    "topics": ["Differential Equations", "Integration"],
+    "difficulty": 3,
+    "image": "images/cie-alevel-math/p3/2023_MJ_P32_Q08.webp",
+    "ms_image": "images/cie-alevel-math/p3/2023_MJ_P32_Q08_MS.webp",
+    "notes": "Key step: separate variables and use partial fractions before integrating $\\int \\frac{1}{y(1-y)}\\,dy$."
+  },
+  {
+    "id": "cie-9231-2024-on-fp1-q03",
+    "board": "cie-alevel-fm",
+    "paper": "FP1",
+    "year": 2024,
+    "session": "Oct/Nov",
+    "variant": "12",
+    "question_num": "Q3",
+    "topics": ["Roots of Polynomial Equations", "Proof by Induction"],
+    "difficulty": 2,
+    "image": "images/cie-alevel-fm/fp1/2024_ON_FP12_Q03.webp",
+    "ms_image": "images/cie-alevel-fm/fp1/2024_ON_FP12_Q03_MS.webp",
+    "notes": "Substitute $u = x^2$ to form the transformed cubic directly."
+  },
+  {
+    "id": "cie-0580-2022-mj-p42-q06",
+    "board": "cie-igcse-0580",
+    "paper": "Paper 4 (Extended)",
+    "year": 2022,
+    "session": "May/June",
+    "variant": "42",
+    "question_num": "Q6",
+    "topics": ["Trigonometry", "Mensuration"],
+    "difficulty": 2,
+    "image": "images/cie-igcse-0580/p4/2022_MJ_P42_Q06.webp",
+    "ms_image": "images/cie-igcse-0580/p4/2022_MJ_P42_Q06_MS.webp",
+    "notes": "Remind students to keep intermediate values to at least 4 s.f. before rounding the final angle."
+  }
+]

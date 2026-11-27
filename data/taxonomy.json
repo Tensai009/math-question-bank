@@ -1,0 +1,109 @@
+{
+  "boards": [
+    {
+      "id": "cie-igcse-0580",
+      "name": "IGCSE CIE 0580",
+      "papers": ["Paper 2 (Extended)", "Paper 4 (Extended)", "Paper 1 (Core)", "Paper 3 (Core)"],
+      "topics": [
+        "Number", "Algebra & Graphs", "Coordinate Geometry", "Geometry",
+        "Mensuration", "Trigonometry", "Transformations & Vectors",
+        "Probability", "Statistics", "Functions", "Differentiation"
+      ]
+    },
+    {
+      "id": "cie-igcse-0607",
+      "name": "IGCSE International Math (0607)",
+      "papers": ["Paper 2", "Paper 4", "Paper 6 (Investigation)"],
+      "topics": [
+        "Number", "Algebra", "Functions", "Coordinate Geometry", "Geometry",
+        "Vectors & Transformations", "Mensuration", "Trigonometry",
+        "Sets", "Probability", "Statistics"
+      ]
+    },
+    {
+      "id": "cie-igcse-0606",
+      "name": "IGCSE Additional Math (0606)",
+      "papers": ["Paper 1", "Paper 2"],
+      "topics": [
+        "Functions", "Quadratic Functions", "Equations, Inequalities & Graphs",
+        "Indices & Surds", "Factors of Polynomials", "Simultaneous Equations",
+        "Logarithmic & Exponential Functions", "Straight Line Graphs",
+        "Circular Measure", "Trigonometry", "Permutations & Combinations",
+        "Series", "Vectors in Two Dimensions", "Differentiation & Integration"
+      ]
+    },
+    {
+      "id": "edexcel-igcse",
+      "name": "IGCSE Edexcel (4MA1)",
+      "papers": ["Paper 1H", "Paper 2H", "Paper 1F", "Paper 2F"],
+      "topics": ["Number", "Algebra", "Sequences & Functions", "Geometry", "Vectors", "Statistics & Probability"]
+    },
+    {
+      "id": "edexcel-igcse-fm",
+      "name": "IGCSE Edexcel Further Pure (4PM1)",
+      "papers": ["Paper 1", "Paper 2"],
+      "topics": [
+        "Logarithmic Functions & Indices", "Quadratic Functions", "Identities & Inequalities",
+        "Graphs", "Series", "Binomial Series", "Vectors", "Coordinate Geometry",
+        "Calculus", "Trigonometry"
+      ]
+    },
+    {
+      "id": "cie-alevel-math",
+      "name": "CIE A-Level Math (9709)",
+      "papers": ["P1", "P3", "M1", "S1"],
+      "topics": [
+        "Quadratics", "Functions", "Coordinate Geometry", "Circular Measure",
+        "Trigonometry", "Series", "Differentiation", "Integration",
+        "Algebra & Polynomials", "Logarithmic & Exponential Functions",
+        "Numerical Solution of Equations", "Vectors", "Differential Equations",
+        "Complex Numbers", "Forces & Equilibrium", "Kinematics", "Momentum",
+        "Newton's Laws", "Energy, Work & Power", "Representation of Data",
+        "Permutations & Combinations", "Probability", "Discrete Random Variables",
+        "Normal Distribution"
+      ]
+    },
+    {
+      "id": "cie-alevel-fm",
+      "name": "CIE A-Level Further Math (9231)",
+      "papers": ["FP1", "FP2", "Further Mechanics", "Further Statistics"],
+      "topics": [
+        "Roots of Polynomial Equations", "Rational Functions & Graphs",
+        "Summation of Series", "Matrices", "Polar Coordinates", "Vectors",
+        "Proof by Induction", "Hyperbolic Functions", "Complex Numbers (De Moivre)",
+        "Differential Equations", "Further Integration", "Projectile Motion",
+        "Equilibrium of a Rigid Body", "Circular Motion", "Hooke's Law",
+        "Linear Motion under Variable Force", "Momentum & Collisions",
+        "Continuous Random Variables", "Inference & Confidence Intervals",
+        "Chi-Squared Tests", "Non-Parametric Tests", "Probability Generating Functions"
+      ]
+    },
+    {
+      "id": "edexcel-alevel-math",
+      "name": "Edexcel A-Level Maths (IAL)",
+      "papers": ["P1", "P2", "P3", "P4", "M1", "M2", "S1", "S2", "S3", "D1"],
+      "topics": [
+        "Pure Math", "Calculus", "Vectors", "Series", "Mechanics",
+        "Statistics", "Hypothesis Testing", "Decision Math & Algorithms"
+      ]
+    },
+    {
+      "id": "ib-math",
+      "name": "IB Maths (AA/AI SL/HL)",
+      "papers": ["AA SL", "AA HL", "AI SL", "AI HL"],
+      "topics": [
+        "Number & Algebra", "Functions", "Geometry & Trigonometry",
+        "Statistics & Probability", "Calculus"
+      ]
+    },
+    {
+      "id": "sat",
+      "name": "Digital SAT Math",
+      "papers": ["Module 1", "Module 2 (Hard)", "Module 2 (Easy)"],
+      "topics": [
+        "Algebra", "Advanced Math", "Problem-Solving & Data Analysis",
+        "Geometry & Trigonometry"
+      ]
+    }
+  ]
+}
